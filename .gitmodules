@@ -1,0 +1,3 @@
+[submodule "picostack"]
+	path = picostack
+	url = https://github.com/Honzasko/picostack.git
